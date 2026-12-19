@@ -1,0 +1,28 @@
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\bin\Debug\net8.0\Cowboys&Aliens.exe
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\bin\Debug\net8.0\Cowboys&Aliens.deps.json
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\bin\Debug\net8.0\Cowboys&Aliens.runtimeconfig.json
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\bin\Debug\net8.0\Cowboys&Aliens.dll
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\bin\Debug\net8.0\Cowboys&Aliens.pdb
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.AssemblyInfoInputs.cache
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.AssemblyInfo.cs
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.csproj.CoreCompileInputs.cache
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.dll
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\refint\Cowboys&Aliens.dll
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.pdb
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.genruntimeconfig.cache
+C:\Users\natal\source\repos\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\ref\Cowboys&Aliens.dll
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\bin\Debug\net8.0\Cowboys&Aliens.exe
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\bin\Debug\net8.0\Cowboys&Aliens.deps.json
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\bin\Debug\net8.0\Cowboys&Aliens.runtimeconfig.json
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\bin\Debug\net8.0\Cowboys&Aliens.dll
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\bin\Debug\net8.0\Cowboys&Aliens.pdb
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.AssemblyInfoInputs.cache
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.AssemblyInfo.cs
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.csproj.CoreCompileInputs.cache
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.dll
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\refint\Cowboys&Aliens.dll
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.pdb
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\Cowboys&Aliens.genruntimeconfig.cache
+C:\Users\natal\OneDrive\2DAM\Progra servicios\Cowboys&Aliens\Cowboys&Aliens\obj\Debug\net8.0\ref\Cowboys&Aliens.dll
